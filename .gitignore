@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Test results
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Generated tests (optional - uncomment to ignore)
+# tests/*.spec.ts
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug logs
+*.log
+npm-debug.log*
